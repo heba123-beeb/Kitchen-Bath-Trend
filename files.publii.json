@@ -2,7 +2,17 @@
     {
         "path": "404.html",
         "type": "file",
-        "md5": "fad2fe4d28290a6dc4d0e5fe403be1a7"
+        "md5": "46ab59124321d9b518d60613434eaa32"
+    },
+    {
+        "path": "a-complete-guide-to-modern-kitchen-convenience",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/a-complete-guide-to-modern-kitchen-convenience/index.html",
+        "type": "file",
+        "md5": "eab43f7ef4d79b4c2243c50c3cdefd74"
     },
     {
         "path": "a-complete-guide-to-stylish-and-functional-modern-kitchens",
@@ -12,7 +22,7 @@
     {
         "path": "/a-complete-guide-to-stylish-and-functional-modern-kitchens/index.html",
         "type": "file",
-        "md5": "b0118752399694b86152cefe1858ca50"
+        "md5": "a6b64d381e54d0cf2f95ab2ac975a22b"
     },
     {
         "path": "a-modern-and-efficient-solution-for-stylish-kitchen-designs",
@@ -22,7 +32,7 @@
     {
         "path": "/a-modern-and-efficient-solution-for-stylish-kitchen-designs/index.html",
         "type": "file",
-        "md5": "f790864eb24ed082b80912457ead1a99"
+        "md5": "c0ce6d64f426219a63cb3990ae82c8a6"
     },
     {
         "path": "a-modern-and-energy-efficient-choice-for-contemporary-kitchens",
@@ -32,7 +42,17 @@
     {
         "path": "/a-modern-and-energy-efficient-choice-for-contemporary-kitchens/index.html",
         "type": "file",
-        "md5": "23f85212e1c8ac10cc26badcd0a65009"
+        "md5": "08f2bbd10fb286c776313db3d523e2dc"
+    },
+    {
+        "path": "a-modern-approach-to-sleek-and-functional-interior-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/a-modern-approach-to-sleek-and-functional-interior-design/index.html",
+        "type": "file",
+        "md5": "a00a4c95dadb0ddbe5305caa1faa87cc"
     },
     {
         "path": "a-smart-and-stylish-solution-for-modern-kitchens",
@@ -42,7 +62,7 @@
     {
         "path": "/a-smart-and-stylish-solution-for-modern-kitchens/index.html",
         "type": "file",
-        "md5": "a48c183d0680a7e1679e619178a7aa57"
+        "md5": "c6bc2a26e24aeb2d8976e369beed1a48"
     },
     {
         "path": "about-us",
@@ -52,7 +72,7 @@
     {
         "path": "/about-us/index.html",
         "type": "file",
-        "md5": "d2a01f09f37373613537c8c1c4142c47"
+        "md5": "23676b726957ab5794154c5b37e962a5"
     },
     {
         "path": "assets",
@@ -137,7 +157,7 @@
     {
         "path": "/authors/mark-e-thomas/index.html",
         "type": "file",
-        "md5": "5759204b8c370848f9922391bb3939c4"
+        "md5": "b6d49918bae1eef8b361697bf69c8294"
     },
     {
         "path": "authors/mark-e-thomas/page",
@@ -152,7 +172,7 @@
     {
         "path": "/authors/mark-e-thomas/page/2/index.html",
         "type": "file",
-        "md5": "0b3cc24e634ddc7c75d656364c74538e"
+        "md5": "a97aafc8cd8fe946260e63df3705a4fa"
     },
     {
         "path": "authors/mark-e-thomas/page/3",
@@ -162,7 +182,7 @@
     {
         "path": "/authors/mark-e-thomas/page/3/index.html",
         "type": "file",
-        "md5": "29d6860e403beee3f53dcdb410a83d7a"
+        "md5": "50e98a7a5a5b6f805a18351e3297486c"
     },
     {
         "path": "authors/mark-e-thomas/page/4",
@@ -172,7 +192,17 @@
     {
         "path": "/authors/mark-e-thomas/page/4/index.html",
         "type": "file",
-        "md5": "a016e955c316c5e83d9366f82dc8da5e"
+        "md5": "905c13b40e471832cec5429398b8c1f2"
+    },
+    {
+        "path": "authors/mark-e-thomas/page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/mark-e-thomas/page/5/index.html",
+        "type": "file",
+        "md5": "dfe18adf4d13ea396663c3e7c01d3141"
     },
     {
         "path": "built-in-ovens-a-perfect-blend-of-modern-design-and-cooking-performance",
@@ -182,7 +212,7 @@
     {
         "path": "/built-in-ovens-a-perfect-blend-of-modern-design-and-cooking-performance/index.html",
         "type": "file",
-        "md5": "bf4a6e5d4cb41457e3ec2a50b86ca5cf"
+        "md5": "cf67a84bad2b0047ea547af007c8d66e"
     },
     {
         "path": "choosing-the-perfect-surface-for-a-functional-and-stylish-kitchen",
@@ -192,7 +222,7 @@
     {
         "path": "/choosing-the-perfect-surface-for-a-functional-and-stylish-kitchen/index.html",
         "type": "file",
-        "md5": "39cd2e1405b59e4fb65e2d69f7243ff6"
+        "md5": "6673ba8a6f6831b44296532340dcc170"
     },
     {
         "path": "combining-kitchen-convenience-with-modern-design",
@@ -202,7 +232,7 @@
     {
         "path": "/combining-kitchen-convenience-with-modern-design/index.html",
         "type": "file",
-        "md5": "b09118d1bf510c37014002dac88c0ba0"
+        "md5": "fb01b992a9aaf2b36dc0aae1a8d09b47"
     },
     {
         "path": "combining-modern-kitchen-design-with-everyday-cooking-convenience",
@@ -212,7 +242,7 @@
     {
         "path": "/combining-modern-kitchen-design-with-everyday-cooking-convenience/index.html",
         "type": "file",
-        "md5": "2b08a2274c365502c1c13b819e6f4d6b"
+        "md5": "574aeca16b3bffbec730b6aa9f9d15b5"
     },
     {
         "path": "combining-modern-style-and-everyday-kitchen-convenience",
@@ -222,7 +252,7 @@
     {
         "path": "/combining-modern-style-and-everyday-kitchen-convenience/index.html",
         "type": "file",
-        "md5": "b7eec0791b1641803bc6448949d30f25"
+        "md5": "ed0ada0b7c9b106045a54d5f864e36b9"
     },
     {
         "path": "contact-us",
@@ -232,7 +262,17 @@
     {
         "path": "/contact-us/index.html",
         "type": "file",
-        "md5": "8803032b9e8d426514b4223a877aa19e"
+        "md5": "cec62b2082198a04e665bcd0a75252bc"
+    },
+    {
+        "path": "create-a-luxurious-and-relaxing-bathroom-experience",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/create-a-luxurious-and-relaxing-bathroom-experience/index.html",
+        "type": "file",
+        "md5": "c06698ab4bf8174a93072fb3aa75d4fe"
     },
     {
         "path": "creating-a-functional-and-stylish-kitchen-space",
@@ -242,7 +282,7 @@
     {
         "path": "/creating-a-functional-and-stylish-kitchen-space/index.html",
         "type": "file",
-        "md5": "c4f3c155d392fcb7e6e4cf80e4680396"
+        "md5": "857a6875a1ea5add679be9c609e5d01f"
     },
     {
         "path": "creating-a-functional-and-stylish-kitchen-with-modern-appliance-solutions",
@@ -252,7 +292,7 @@
     {
         "path": "/creating-a-functional-and-stylish-kitchen-with-modern-appliance-solutions/index.html",
         "type": "file",
-        "md5": "6ded441cd7e24e1ff912a98c77993e32"
+        "md5": "d7d15a0743d3fb21bfbc262a26d0d1f6"
     },
     {
         "path": "creating-a-functional-and-stylish-modern-kitchen",
@@ -262,7 +302,7 @@
     {
         "path": "/creating-a-functional-and-stylish-modern-kitchen/index.html",
         "type": "file",
-        "md5": "4aaa3d6f9c4fd5564c475280de60e916"
+        "md5": "5894774575fbf0dc5b6c00ca182a5611"
     },
     {
         "path": "creating-a-modern-and-functional-kitchen-with-smart-appliance-choices",
@@ -272,7 +312,7 @@
     {
         "path": "/creating-a-modern-and-functional-kitchen-with-smart-appliance-choices/index.html",
         "type": "file",
-        "md5": "f662e47274618ea958797db32138fbcd"
+        "md5": "45ced458f1f06c4d0de2b75f24b8ca11"
     },
     {
         "path": "creating-a-practical-and-stylish-kitchen-with-modern-fixture-designs",
@@ -282,7 +322,7 @@
     {
         "path": "/creating-a-practical-and-stylish-kitchen-with-modern-fixture-designs/index.html",
         "type": "file",
-        "md5": "e642c906e415b3a03e91f0180437559a"
+        "md5": "efaf387b6d78f01c1f7307c7f2f38057"
     },
     {
         "path": "creating-a-spacious-and-functional-home-through-modern-interior-design",
@@ -292,7 +332,7 @@
     {
         "path": "/creating-a-spacious-and-functional-home-through-modern-interior-design/index.html",
         "type": "file",
-        "md5": "def0d365bc11134a853644a981697e03"
+        "md5": "9d9633e04d61959350d15a4627dbf289"
     },
     {
         "path": "creating-modern-and-functional-bathrooms-with-smart-design-choices",
@@ -302,7 +342,7 @@
     {
         "path": "/creating-modern-and-functional-bathrooms-with-smart-design-choices/index.html",
         "type": "file",
-        "md5": "be4297b5b5f18aa264a91a859c482979"
+        "md5": "ace921a6849cb101bf481f153f411e4d"
     },
     {
         "path": "creating-spacious-and-functional-kitchen-interiors",
@@ -312,7 +352,7 @@
     {
         "path": "/creating-spacious-and-functional-kitchen-interiors/index.html",
         "type": "file",
-        "md5": "c641e51926ea1cc52e20a2dadf604455"
+        "md5": "fe09a3066e1acc582841ff940636a7bd"
     },
     {
         "path": "enhance-your-home-with-modern-lighting-and-elegant-reflective-designs",
@@ -322,17 +362,17 @@
     {
         "path": "/enhance-your-home-with-modern-lighting-and-elegant-reflective-designs/index.html",
         "type": "file",
-        "md5": "fc614234fa83a989ee97a45f53497bcc"
+        "md5": "5d95eb4a0a2cc1056aa98c435a926fcd"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "559e89de4930480c025ecf20c216b9c6"
+        "md5": "15bf7bd830b32b1a6ec49e95854d64a3"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "36028056c78ae51d2b5505f245598817"
+        "md5": "6801e6602dae1d10b608ecf7501a9817"
     },
     {
         "path": "handleless-cabinets-sleek-and-elegant-solutions-for-contemporary-kitchens",
@@ -342,12 +382,12 @@
     {
         "path": "/handleless-cabinets-sleek-and-elegant-solutions-for-contemporary-kitchens/index.html",
         "type": "file",
-        "md5": "ada9d2889a243b494e0eefcc6b21dada"
+        "md5": "e2acb5a6fdba0d2859932ff92a04afd8"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "0882bfeb3dad179125434b3b4d72ea58"
+        "md5": "317707d0a9040ccdba15f0ef89cd0234"
     },
     {
         "path": "integrated-dishwashers-a-seamless-and-stylish-solution-for-modern-kitchens",
@@ -357,7 +397,7 @@
     {
         "path": "/integrated-dishwashers-a-seamless-and-stylish-solution-for-modern-kitchens/index.html",
         "type": "file",
-        "md5": "731143f9764650886ceaf536497d7c4e"
+        "md5": "1dbffe086f9f8051ffc2696da08bba54"
     },
     {
         "path": "island-countertops-stylish-and-functional-ideas-for-the-perfect-kitchen",
@@ -367,7 +407,7 @@
     {
         "path": "/island-countertops-stylish-and-functional-ideas-for-the-perfect-kitchen/index.html",
         "type": "file",
-        "md5": "27b55ce341012474deb70bd31eccb39e"
+        "md5": "386d423a2d5a692728ed60736562e644"
     },
     {
         "path": "led-mirrors-modern-lighting-and-elegant-bathroom-solutions",
@@ -377,7 +417,7 @@
     {
         "path": "/led-mirrors-modern-lighting-and-elegant-bathroom-solutions/index.html",
         "type": "file",
-        "md5": "9855a619c6e2baa01e69bb94029702d7"
+        "md5": "4da933836a81a97da70cf1638e48d8b7"
     },
     {
         "path": "media",
@@ -2925,6 +2965,406 @@
         "md5": "f41dcea586e471d58fe08a8db8bfc0ad"
     },
     {
+        "path": "media/posts/43",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/43/images-2026-12-14T092308.904.jpg",
+        "type": "file",
+        "md5": "586135f55361d416c77d8f92ace0c1ff"
+    },
+    {
+        "path": "/media/posts/43/images-2026-12-14T092312.732.jpg",
+        "type": "file",
+        "md5": "5b1060eee8b6e4729e610c058da6f807"
+    },
+    {
+        "path": "media/posts/43/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092308.904-2xl.jpg",
+        "type": "file",
+        "md5": "1babc0385e3c3077415fcbfbf65a858a"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092308.904-lg.jpg",
+        "type": "file",
+        "md5": "1babc0385e3c3077415fcbfbf65a858a"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092308.904-md.jpg",
+        "type": "file",
+        "md5": "1babc0385e3c3077415fcbfbf65a858a"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092308.904-sm.jpg",
+        "type": "file",
+        "md5": "1babc0385e3c3077415fcbfbf65a858a"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092308.904-xl.jpg",
+        "type": "file",
+        "md5": "1babc0385e3c3077415fcbfbf65a858a"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092308.904-xs.jpg",
+        "type": "file",
+        "md5": "1babc0385e3c3077415fcbfbf65a858a"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092312.732-2xl.jpg",
+        "type": "file",
+        "md5": "cab06465f588b338cc770fdd9eef9d2d"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092312.732-lg.jpg",
+        "type": "file",
+        "md5": "cab06465f588b338cc770fdd9eef9d2d"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092312.732-md.jpg",
+        "type": "file",
+        "md5": "cab06465f588b338cc770fdd9eef9d2d"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092312.732-sm.jpg",
+        "type": "file",
+        "md5": "cab06465f588b338cc770fdd9eef9d2d"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092312.732-xl.jpg",
+        "type": "file",
+        "md5": "cab06465f588b338cc770fdd9eef9d2d"
+    },
+    {
+        "path": "/media/posts/43/responsive/images-2026-12-14T092312.732-xs.jpg",
+        "type": "file",
+        "md5": "4e394241190b321271589630d3595505"
+    },
+    {
+        "path": "media/posts/45",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/45/images-2026-12-29T201951.274.jpg",
+        "type": "file",
+        "md5": "bc239bc33e8d113d322253c4a3f18fe3"
+    },
+    {
+        "path": "/media/posts/45/images-2026-12-29T202001.084.jpg",
+        "type": "file",
+        "md5": "ee0db98031e3c6aaa4c28c2e8fdd14b6"
+    },
+    {
+        "path": "media/posts/45/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T201951.274-2xl.jpg",
+        "type": "file",
+        "md5": "be49a0a01cca7d5d3b8e002b5e13d7ca"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T201951.274-lg.jpg",
+        "type": "file",
+        "md5": "be49a0a01cca7d5d3b8e002b5e13d7ca"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T201951.274-md.jpg",
+        "type": "file",
+        "md5": "be49a0a01cca7d5d3b8e002b5e13d7ca"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T201951.274-sm.jpg",
+        "type": "file",
+        "md5": "4b7989a159a1c7b4c3bff1bcdb3dac5b"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T201951.274-xl.jpg",
+        "type": "file",
+        "md5": "be49a0a01cca7d5d3b8e002b5e13d7ca"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T201951.274-xs.jpg",
+        "type": "file",
+        "md5": "d2ea39a668e4b3b51440d66e009bde94"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T202001.084-2xl.jpg",
+        "type": "file",
+        "md5": "5a4b6e844ba6566711d737210514f376"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T202001.084-lg.jpg",
+        "type": "file",
+        "md5": "5a4b6e844ba6566711d737210514f376"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T202001.084-md.jpg",
+        "type": "file",
+        "md5": "5a4b6e844ba6566711d737210514f376"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T202001.084-sm.jpg",
+        "type": "file",
+        "md5": "5a4b6e844ba6566711d737210514f376"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T202001.084-xl.jpg",
+        "type": "file",
+        "md5": "5a4b6e844ba6566711d737210514f376"
+    },
+    {
+        "path": "/media/posts/45/responsive/images-2026-12-29T202001.084-xs.jpg",
+        "type": "file",
+        "md5": "2a03c716f06cec61b2a22039bab1106f"
+    },
+    {
+        "path": "media/posts/46",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/46/images-2026-12-29T202510.847.jpg",
+        "type": "file",
+        "md5": "3f594f1cd83fba755a728768e0a4508d"
+    },
+    {
+        "path": "/media/posts/46/images-2026-12-29T202518.516.jpg",
+        "type": "file",
+        "md5": "54aeff8f96716d2ac8f888e179c4f88f"
+    },
+    {
+        "path": "media/posts/46/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202510.847-2xl.jpg",
+        "type": "file",
+        "md5": "9e9a11ede67c2c2985710855d75487c3"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202510.847-lg.jpg",
+        "type": "file",
+        "md5": "9e9a11ede67c2c2985710855d75487c3"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202510.847-md.jpg",
+        "type": "file",
+        "md5": "9e9a11ede67c2c2985710855d75487c3"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202510.847-sm.jpg",
+        "type": "file",
+        "md5": "8879a36bcaef77da0eb8067b973cd313"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202510.847-xl.jpg",
+        "type": "file",
+        "md5": "9e9a11ede67c2c2985710855d75487c3"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202510.847-xs.jpg",
+        "type": "file",
+        "md5": "8fcfd7a30da3c2bb28466c3c1437c932"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202518.516-2xl.jpg",
+        "type": "file",
+        "md5": "4e715c665f8eac2291ffc8d990567e39"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202518.516-lg.jpg",
+        "type": "file",
+        "md5": "4e715c665f8eac2291ffc8d990567e39"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202518.516-md.jpg",
+        "type": "file",
+        "md5": "4e715c665f8eac2291ffc8d990567e39"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202518.516-sm.jpg",
+        "type": "file",
+        "md5": "4e715c665f8eac2291ffc8d990567e39"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202518.516-xl.jpg",
+        "type": "file",
+        "md5": "4e715c665f8eac2291ffc8d990567e39"
+    },
+    {
+        "path": "/media/posts/46/responsive/images-2026-12-29T202518.516-xs.jpg",
+        "type": "file",
+        "md5": "55f4cc211d486a5c27cdfe3385a66599"
+    },
+    {
+        "path": "media/posts/47",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/47/images-2026-12-29T202906.569.jpg",
+        "type": "file",
+        "md5": "63f66f9981b566661ced89cd0f33e619"
+    },
+    {
+        "path": "/media/posts/47/images-2026-12-29T202910.713.jpg",
+        "type": "file",
+        "md5": "1511154dcc5cca2b4fbbb917da4bbb68"
+    },
+    {
+        "path": "media/posts/47/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202906.569-2xl.jpg",
+        "type": "file",
+        "md5": "fd1edfa369097501e5f18d2568a2d1a8"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202906.569-lg.jpg",
+        "type": "file",
+        "md5": "fd1edfa369097501e5f18d2568a2d1a8"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202906.569-md.jpg",
+        "type": "file",
+        "md5": "fd1edfa369097501e5f18d2568a2d1a8"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202906.569-sm.jpg",
+        "type": "file",
+        "md5": "9eecb1656f6e400bf4f11e91710c3e02"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202906.569-xl.jpg",
+        "type": "file",
+        "md5": "fd1edfa369097501e5f18d2568a2d1a8"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202906.569-xs.jpg",
+        "type": "file",
+        "md5": "61ddc867cfe3cee011d849a615ebb782"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202910.713-2xl.jpg",
+        "type": "file",
+        "md5": "2fbd036b6e13720df8be0d6851080286"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202910.713-lg.jpg",
+        "type": "file",
+        "md5": "2fbd036b6e13720df8be0d6851080286"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202910.713-md.jpg",
+        "type": "file",
+        "md5": "2fbd036b6e13720df8be0d6851080286"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202910.713-sm.jpg",
+        "type": "file",
+        "md5": "4081d8670a85d60077e03090f0cafb70"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202910.713-xl.jpg",
+        "type": "file",
+        "md5": "2fbd036b6e13720df8be0d6851080286"
+    },
+    {
+        "path": "/media/posts/47/responsive/images-2026-12-29T202910.713-xs.jpg",
+        "type": "file",
+        "md5": "74f10d03afa000a00e2f2552c7356bd1"
+    },
+    {
+        "path": "media/posts/48",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/48/images-2026-12-29T203206.549.jpg",
+        "type": "file",
+        "md5": "220e78763d85c392592df4c80abf5cc2"
+    },
+    {
+        "path": "/media/posts/48/images-2026-12-29T203215.170.jpg",
+        "type": "file",
+        "md5": "22d4a9b9ddb2cfeee3d5f0df097a2940"
+    },
+    {
+        "path": "media/posts/48/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203206.549-2xl.jpg",
+        "type": "file",
+        "md5": "3decdab0cca1cef92e9ad58253367a0b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203206.549-lg.jpg",
+        "type": "file",
+        "md5": "3decdab0cca1cef92e9ad58253367a0b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203206.549-md.jpg",
+        "type": "file",
+        "md5": "3decdab0cca1cef92e9ad58253367a0b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203206.549-sm.jpg",
+        "type": "file",
+        "md5": "3decdab0cca1cef92e9ad58253367a0b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203206.549-xl.jpg",
+        "type": "file",
+        "md5": "3decdab0cca1cef92e9ad58253367a0b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203206.549-xs.jpg",
+        "type": "file",
+        "md5": "e53f636fe07b2be85b34b3683edbf65b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203215.170-2xl.jpg",
+        "type": "file",
+        "md5": "2d6aeda64e2c47f3be6145a57256829b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203215.170-lg.jpg",
+        "type": "file",
+        "md5": "2d6aeda64e2c47f3be6145a57256829b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203215.170-md.jpg",
+        "type": "file",
+        "md5": "2d6aeda64e2c47f3be6145a57256829b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203215.170-sm.jpg",
+        "type": "file",
+        "md5": "2d6aeda64e2c47f3be6145a57256829b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203215.170-xl.jpg",
+        "type": "file",
+        "md5": "2d6aeda64e2c47f3be6145a57256829b"
+    },
+    {
+        "path": "/media/posts/48/responsive/images-2026-12-29T203215.170-xs.jpg",
+        "type": "file",
+        "md5": "22143fe8d140809540c48772084c708b"
+    },
+    {
         "path": "media/posts/5",
         "type": "directory",
         "md5": false
@@ -3377,7 +3817,7 @@
     {
         "path": "/modern-bathroom-design-ideas-for-a-brighter-and-more-elegant-home/index.html",
         "type": "file",
-        "md5": "bf39587738e0ed576130c5a3a50bdcdd"
+        "md5": "c035f88573e380a69f71d99ed4518151"
     },
     {
         "path": "modern-bathroom-design-with-style-and-functionality",
@@ -3387,7 +3827,7 @@
     {
         "path": "/modern-bathroom-design-with-style-and-functionality/index.html",
         "type": "file",
-        "md5": "8b44cc92fd380ab717cef8a5ba5240d2"
+        "md5": "754d6ee356260e52d850f1c1ae192e71"
     },
     {
         "path": "modern-kitchen-design-creating-elegant-and-functional-spaces",
@@ -3397,7 +3837,7 @@
     {
         "path": "/modern-kitchen-design-creating-elegant-and-functional-spaces/index.html",
         "type": "file",
-        "md5": "16de093be43701230ff297646d243983"
+        "md5": "812cd2a5acaebd3d9f8dddb0fc7bf8e5"
     },
     {
         "path": "modern-kitchen-innovations-for-a-more-efficient-cooking-experience",
@@ -3407,7 +3847,17 @@
     {
         "path": "/modern-kitchen-innovations-for-a-more-efficient-cooking-experience/index.html",
         "type": "file",
-        "md5": "6bd0a7ca60120b12251085493676b234"
+        "md5": "9416f7efb67c3b15cdb235106a5083e4"
+    },
+    {
+        "path": "natural-texture-and-timeless-charm-for-beautiful-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/natural-texture-and-timeless-charm-for-beautiful-interiors/index.html",
+        "type": "file",
+        "md5": "e814551e72816973f1c00fd002f0a424"
     },
     {
         "path": "natural-ways-to-create-privacy-and-style-in-modern-living-spaces",
@@ -3417,7 +3867,7 @@
     {
         "path": "/natural-ways-to-create-privacy-and-style-in-modern-living-spaces/index.html",
         "type": "file",
-        "md5": "a7f01407b76585f1e99107007d5e144b"
+        "md5": "9c825eeee19828d7c307df3986587c9e"
     },
     {
         "path": "open-concept-layouts-designing-beautiful-spacious-and-functional-modern-homes",
@@ -3427,7 +3877,7 @@
     {
         "path": "/open-concept-layouts-designing-beautiful-spacious-and-functional-modern-homes/index.html",
         "type": "file",
-        "md5": "74e3a376832e2b5b4b89139b989b2976"
+        "md5": "ce4a8d2802c18d77493f49ae4ed14ac1"
     },
     {
         "path": "page",
@@ -3442,7 +3892,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "8865556a4e9d4d25834b52b403c9f8dd"
+        "md5": "c30584b026d467a58337f7ab424e8927"
     },
     {
         "path": "page/3",
@@ -3452,7 +3902,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "1f6c69b12983303ca884651c938721e1"
+        "md5": "b72edc07f30040e2e2ea409820ba9be6"
     },
     {
         "path": "page/4",
@@ -3462,7 +3912,17 @@
     {
         "path": "/page/4/index.html",
         "type": "file",
-        "md5": "36be71312d6cf35943ea4e39bdbb1565"
+        "md5": "532c8e4743b5ca21bebc6a5d43838fdb"
+    },
+    {
+        "path": "page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/5/index.html",
+        "type": "file",
+        "md5": "85175c27177e0650762449028234ed29"
     },
     {
         "path": "privacy-policy",
@@ -3472,7 +3932,7 @@
     {
         "path": "/privacy-policy/index.html",
         "type": "file",
-        "md5": "d79392fb152c09e5834e8e739811b1ca"
+        "md5": "a1b32da6f8ae96b28849a9d52b4b8622"
     },
     {
         "path": "rain-showerheads-creating-a-luxurious-and-relaxing-bathroom-experience",
@@ -3482,7 +3942,7 @@
     {
         "path": "/rain-showerheads-creating-a-luxurious-and-relaxing-bathroom-experience/index.html",
         "type": "file",
-        "md5": "93cb095c25c0e55b7fe1100502e39e5a"
+        "md5": "5507fc754bcba32772c994d8545dbb28"
     },
     {
         "path": "robots.txt",
@@ -3492,7 +3952,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "0a399de38ce00840a6f0249c83f18274"
+        "md5": "d510ad751e30fb7f71998979aa002a2b"
     },
     {
         "path": "sitemap.xsl",
@@ -3507,7 +3967,17 @@
     {
         "path": "/smart-storage-solutions-for-an-organized-kitchen/index.html",
         "type": "file",
-        "md5": "19380e1e9d2c0fda2134c71d25642d34"
+        "md5": "fd010b1d828827917c337a9bf38492e7"
+    },
+    {
+        "path": "smart-storage-solutions-for-organized-modern-kitchens",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/smart-storage-solutions-for-organized-modern-kitchens/index.html",
+        "type": "file",
+        "md5": "f8d3b4494fc0cdb481d227dedfa3b311"
     },
     {
         "path": "stylish-and-functional-solutions-for-modern-kitchens",
@@ -3517,7 +3987,7 @@
     {
         "path": "/stylish-and-functional-solutions-for-modern-kitchens/index.html",
         "type": "file",
-        "md5": "4a69c38861e685e2841bbb1e203eb9c8"
+        "md5": "76a418544c0249369b35e4667469efb7"
     },
     {
         "path": "stylish-and-space-saving-solutions-for-modern-bathrooms",
@@ -3527,7 +3997,7 @@
     {
         "path": "/stylish-and-space-saving-solutions-for-modern-bathrooms/index.html",
         "type": "file",
-        "md5": "9a9fc1e9688b1060bce7b26334777506"
+        "md5": "67eadeae05cebf26f1d8a792496db0ea"
     },
     {
         "path": "tags",
@@ -3542,7 +4012,7 @@
     {
         "path": "/tags/bamboo-room-dividers/index.html",
         "type": "file",
-        "md5": "bc283437347d0922a344ce9f47e6f081"
+        "md5": "a937ccd51f1d55b1fa2b6f1f62c623ee"
     },
     {
         "path": "tags/bathroom-units-and-accessories",
@@ -3552,7 +4022,7 @@
     {
         "path": "/tags/bathroom-units-and-accessories/index.html",
         "type": "file",
-        "md5": "1f335b6586450a42c8f58c7e72f560c7"
+        "md5": "9a7f836bbaad16070b0d69d3497c22b8"
     },
     {
         "path": "tags/bathroom-units-and-accessories/page",
@@ -3567,7 +4037,7 @@
     {
         "path": "/tags/bathroom-units-and-accessories/page/2/index.html",
         "type": "file",
-        "md5": "40a65f6e3c7c5d2a49e5af4936871f3f"
+        "md5": "97d90ae255d2deac74b90485094389f2"
     },
     {
         "path": "tags/built-in-appliances",
@@ -3577,7 +4047,7 @@
     {
         "path": "/tags/built-in-appliances/index.html",
         "type": "file",
-        "md5": "6bce60f184365f1893ed46772a84c635"
+        "md5": "bf61992a90833c747af86cc3e23cb7f7"
     },
     {
         "path": "tags/built-in-ovens",
@@ -3587,7 +4057,7 @@
     {
         "path": "/tags/built-in-ovens/index.html",
         "type": "file",
-        "md5": "4ac3bcf525130ea95d233a658bf9f353"
+        "md5": "4f1580a9290d15b0b6c419d63465b95d"
     },
     {
         "path": "tags/handleless-cabinets",
@@ -3597,12 +4067,12 @@
     {
         "path": "/tags/handleless-cabinets/index.html",
         "type": "file",
-        "md5": "3b2b99c871a53c4590eb4bf14c4947a1"
+        "md5": "1cdfb85edd77019305cdf09d8595039f"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "99d3b34056ed1018d6002c4e7f5130d1"
+        "md5": "31cc299efb63a9219d02843ad4d0e5d8"
     },
     {
         "path": "tags/induction-cooktops",
@@ -3612,7 +4082,7 @@
     {
         "path": "/tags/induction-cooktops/index.html",
         "type": "file",
-        "md5": "2d79a7e0f70b39ca7ee2f89acbd64469"
+        "md5": "3adbc596a2b54338387602d0427e05d9"
     },
     {
         "path": "tags/integrated-dishwashers",
@@ -3622,7 +4092,7 @@
     {
         "path": "/tags/integrated-dishwashers/index.html",
         "type": "file",
-        "md5": "62fe28b5ff9e6ed484c53ab0ccbec910"
+        "md5": "1665a197c8d0adc5e75a86ff244746c2"
     },
     {
         "path": "tags/island-countertops",
@@ -3632,7 +4102,7 @@
     {
         "path": "/tags/island-countertops/index.html",
         "type": "file",
-        "md5": "42d7f4ff7647273ff0f60962abb1fddf"
+        "md5": "3ce33f277ff7ac93103a0970353509ea"
     },
     {
         "path": "tags/kitchen-and-pantry-designs",
@@ -3642,7 +4112,7 @@
     {
         "path": "/tags/kitchen-and-pantry-designs/index.html",
         "type": "file",
-        "md5": "2055e0bec0a9114065757a95a306c8de"
+        "md5": "9edb4dcf5a20447da97bf1b7d5252f09"
     },
     {
         "path": "tags/led-mirrors",
@@ -3652,7 +4122,7 @@
     {
         "path": "/tags/led-mirrors/index.html",
         "type": "file",
-        "md5": "b737a4c4a4c4b4a30973f5d9f67d8ab1"
+        "md5": "5afb22a26bccf5c87cadd7c06967ac6d"
     },
     {
         "path": "tags/modern-kitchen-designs",
@@ -3662,7 +4132,7 @@
     {
         "path": "/tags/modern-kitchen-designs/index.html",
         "type": "file",
-        "md5": "157819199896f256f049fec4be51471d"
+        "md5": "0d909ba20b82b5dd87a8f8e2b84f2773"
     },
     {
         "path": "tags/natural-materials-and-bamboo",
@@ -3672,7 +4142,7 @@
     {
         "path": "/tags/natural-materials-and-bamboo/index.html",
         "type": "file",
-        "md5": "6bc45d2bfff9b4c2aaf145d61afcab18"
+        "md5": "d56c5c32f9ec626ff2d07f23e3aacb1e"
     },
     {
         "path": "tags/open-concept-layouts",
@@ -3682,7 +4152,7 @@
     {
         "path": "/tags/open-concept-layouts/index.html",
         "type": "file",
-        "md5": "37fe1a1eef5ae3ebd8f9ee56d473a960"
+        "md5": "d0577335ea1ead94e58aef4fe72516b2"
     },
     {
         "path": "tags/pantry-pull-outs",
@@ -3692,7 +4162,7 @@
     {
         "path": "/tags/pantry-pull-outs/index.html",
         "type": "file",
-        "md5": "52d6a8bbfd2603c2b0364f9d4aaa8107"
+        "md5": "3d734f1a7d3e8934c4126e0038599683"
     },
     {
         "path": "tags/pull-out-faucets",
@@ -3702,7 +4172,7 @@
     {
         "path": "/tags/pull-out-faucets/index.html",
         "type": "file",
-        "md5": "634f6b783fcb138e1a3abb61d264e18b"
+        "md5": "0d6cc21862399484fa5330d9e4702271"
     },
     {
         "path": "tags/rain-showerheads",
@@ -3712,7 +4182,7 @@
     {
         "path": "/tags/rain-showerheads/index.html",
         "type": "file",
-        "md5": "d3e3c8f82b0551612c7941c74c3176a9"
+        "md5": "7c90fdcdad6668c154e5c781d9e00f26"
     },
     {
         "path": "tags/storage-sinks-and-cabinets",
@@ -3722,7 +4192,7 @@
     {
         "path": "/tags/storage-sinks-and-cabinets/index.html",
         "type": "file",
-        "md5": "54af91df8954a9cf2cb09beb8d91480a"
+        "md5": "6171ac441fb4a3226a8723f1c154e161"
     },
     {
         "path": "tags/under-mount-sinks",
@@ -3732,7 +4202,7 @@
     {
         "path": "/tags/under-mount-sinks/index.html",
         "type": "file",
-        "md5": "d62a427f7432f5d224aa9e57e4ce7621"
+        "md5": "034972390fc19d6c63c355b9cfc99da0"
     },
     {
         "path": "tags/wall-mounted-vanities",
@@ -3742,7 +4212,17 @@
     {
         "path": "/tags/wall-mounted-vanities/index.html",
         "type": "file",
-        "md5": "a8e9f7f8099df7bc3c4ca459572d3c1a"
+        "md5": "4e1b0b1197f7fc96917127643df30919"
+    },
+    {
+        "path": "tags/woven-wall-baskets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/woven-wall-baskets/index.html",
+        "type": "file",
+        "md5": "73fc4006cecde4799aac91616b6f7da3"
     },
     {
         "path": "transform-your-bathroom-into-a-relaxing-retreat",
@@ -3752,7 +4232,7 @@
     {
         "path": "/transform-your-bathroom-into-a-relaxing-retreat/index.html",
         "type": "file",
-        "md5": "783602060aaeab06110cbd21a327e679"
+        "md5": "aa787df46ef1e63d071259248f4da722"
     },
     {
         "path": "transforming-modern-bathrooms-with-stylish-and-functional-design-elements",
@@ -3762,7 +4242,7 @@
     {
         "path": "/transforming-modern-bathrooms-with-stylish-and-functional-design-elements/index.html",
         "type": "file",
-        "md5": "a5cb73c57eae25208421ee0d783c616c"
+        "md5": "b67ba8a59c590fd4185af0b5d822d2a6"
     },
     {
         "path": "transforming-your-bathroom-into-a-relaxing-retreat",
@@ -3772,7 +4252,7 @@
     {
         "path": "/transforming-your-bathroom-into-a-relaxing-retreat/index.html",
         "type": "file",
-        "md5": "de28065d88bd68e5fcbc3325936873b8"
+        "md5": "585865328d8700b3594530901805c990"
     },
     {
         "path": "under-mount-sinks-a-stylish-and-practical-choice-for-modern-kitchens",
@@ -3782,7 +4262,7 @@
     {
         "path": "/under-mount-sinks-a-stylish-and-practical-choice-for-modern-kitchens/index.html",
         "type": "file",
-        "md5": "446dd5bc4b0750cd704a814bdf886774"
+        "md5": "9ede70b980a995681fbde8479c4f7f47"
     },
     {
         "path": "wall-mounted-vanities-a-modern-solution-for-stylish-and-functional-bathrooms",
@@ -3792,7 +4272,7 @@
     {
         "path": "/wall-mounted-vanities-a-modern-solution-for-stylish-and-functional-bathrooms/index.html",
         "type": "file",
-        "md5": "bd5f8c160d3d292d7e920299574b0609"
+        "md5": "e3d0d9c99821265b38380291451ab587"
     },
     {
         "path": "wall-mounted-vanities-modern-solutions-for-a-stylish-and-functional-bathroom",
@@ -3802,6 +4282,6 @@
     {
         "path": "/wall-mounted-vanities-modern-solutions-for-a-stylish-and-functional-bathroom/index.html",
         "type": "file",
-        "md5": "d07ca19caae653ef7e696b0e4286debb"
+        "md5": "281ffb49a650efeb94a3e9f930c3fc59"
     }
 ]
